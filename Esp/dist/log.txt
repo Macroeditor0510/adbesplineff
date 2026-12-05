@@ -1,9 +1,0 @@
-16:12:47.816  === inicio ===
-16:12:47.854  INFO Sin privilegios de administrador. Reintentando elevado...
-16:12:49.476  === inicio ===
-16:12:49.523  OK   BlueStacks abierto (instancia por defecto)
-16:12:54.749  INFO Conectando por ADB...
-16:12:54.869  OK   ADB conectado (127.0.0.1:5555)
-16:12:56.499  OK   Juego abierto
-16:13:12.215  INFO PID 3648
-16:13:12.283  ERR  pid 3648: no hay libil2cpp.so en /proc/3648/maps
